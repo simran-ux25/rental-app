@@ -3,7 +3,7 @@
 Nine TypeScript services behind an API gateway, with MySQL, Redis, Kafka and MinIO. Payment is simulated.
 
 ## Deploy
-See `backend/vehicle-rental-learnn/vehicle-rental-learn/README.md`.
+See `backend/vehicle-infra/README.md`.
 
 ## WebSocket
 Connect to `/api/location/ws` through the gateway with `Authorization: Bearer <token>` (browsers: subprotocols `["bearer", token]`).

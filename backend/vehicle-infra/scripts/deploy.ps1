@@ -1,7 +1,7 @@
 # Creates the kind cluster, builds and loads the 9 images, then applies Terraform.
 $ErrorActionPreference = "Stop"
 $tf = Split-Path $PSScriptRoot -Parent
-$backend = Resolve-Path (Join-Path $tf "..\..")
+$backend = Resolve-Path (Join-Path $tf "..")
 function Check { if ($LASTEXITCODE -ne 0) { throw "Previous command failed" } }
 
 if (-not (Test-Path "$tf\terraform.tfvars")) { throw "Copy terraform.tfvars.example to terraform.tfvars and fill it in" }
