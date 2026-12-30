@@ -1,0 +1,8 @@
+kube_context        = "kind-vehicle-rental-app"
+mysql_root_password = ""
+jwt_secret          = ""
+minio_password      = "" # at least 8 characters
+grafana_password    = ""
+smtp_user           = ""
+smtp_pass           = "" # Gmail app password
+operator_email      = ""
